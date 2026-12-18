@@ -10,7 +10,6 @@ I'm still learning a lot of this as I go. I use the internet as a second brain, 
 
 - Personal website and CMS experiments
 - Self-hosted tools on an Ubuntu box
-- Fire Direction / military operations tools
 - Local knowledge base projects
 - Game server and automation projects
 - Random ideas that are don't actually need projects
